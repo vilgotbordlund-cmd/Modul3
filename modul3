@@ -1,0 +1,58 @@
+import os 
+os.system("cls")
+
+#Höjdcheck för grönan:
+print("Får du åka karuseller på grönan?")
+height = int(input("Hur lång är du i cm?"))
+
+if height >= 140:
+    print("Du får åka!")
+
+else:
+    print("Du får inte åka!")
+
+#Förbättring på välkomsprogrammet:
+
+name = (input("Vad heter du?"))
+age =(input("Hur gammal är du?"))
+
+
+try: 
+    print("Välkommen", name + "! Du är", age, "år gammal och", height, "cm lång")
+
+except:
+    print("Du måste skriva namn med bokstäver, ålder och längd med siffror!")
+
+#BMI kalkylator med try:
+
+print("\nFör att räkna ut din BMI")
+
+weight=int(input("Hur mycket väger du i kg?"))
+heightimeter=float(input("Skriv din läng i meter(exempel 1.80)"))
+bmi=weight/(heightimeter*heightimeter)
+
+try:
+    print("Din BMI är", bmi,)
+except:
+    print("Du måste skriva vikt med siffror!")
+
+#Radien på en cirkel:
+
+print("Nu ska vi räkna ut arean på en cirkel, skriv radien du vill att cirkeln ska ha här:")
+radius=int(input("Radien:"))
+
+area=radius**2*3.14 
+print("Cirkelns area blir", area )
+
+#Tärningskast:
+import random
+dice=random.randint(1,6)
+print("\nEtt tärningskast:")
+print(dice)
+
+#Flera Tärningar:
+
+diceamount=int(input("Ange hur många tärningar du vill kasta:"))
+
+for i in range(diceamount):
+    print("Tärning",i+1, ":", random.randint(1,6))
